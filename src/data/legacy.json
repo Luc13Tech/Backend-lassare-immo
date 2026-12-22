@@ -1,0 +1,3507 @@
+{
+ "offers": [
+  {
+   "id": "residence-lasarre-almadies",
+   "slug": "residence-lasarre-almadies",
+   "title": "Résidence LASARRE",
+   "badge": "À VENDRE",
+   "badgeType": "sale",
+   "location": "Almadies, Dakar",
+   "category": "immeubles",
+   "priceText": "85 000 000 FCFA",
+   "priceNote": "À partir de",
+   "specs": [
+    {
+     "label": "Typologie",
+     "value": "F2, F3, F4, Penthouse"
+    },
+    {
+     "label": "Niveaux",
+     "value": "R+7 avec ascenseurs"
+    },
+    {
+     "label": "Commodités",
+     "value": "Gardiennage 24/7, parking souterrain"
+    }
+   ],
+   "description": "Ensemble résidentiel de grand standing offrant des appartements lumineux, terrasses privatives et prestations techniques de premier ordre.",
+   "longDescription": "Implantée au cœur du quartier recherché des Almadies, la Résidence LASARRE combine isolation phonique renforcée, matériaux nobles et sécurité intégrale. Chaque appartement bénéficie d'une cuisine équipée, de suites parentales et de places de stationnement réservées.",
+   "imageUrl": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (perspective d'architecte)",
+   "status": "Commercialisation en cours",
+   "featured": true
+  },
+  {
+   "id": "appartement-meuble-f3-almadies",
+   "slug": "appartement-meuble-f3-almadies",
+   "title": "Appartement meublé F3",
+   "badge": "À LOUER",
+   "badgeType": "rent",
+   "location": "Almadies, Dakar",
+   "category": "meubles",
+   "priceText": "150 000 FCFA / nuit",
+   "priceNote": "Tarif indicatif court séjour",
+   "specs": [
+    {
+     "label": "Chambres",
+     "value": "2 chambres avec dressing"
+    },
+    {
+     "label": "Salles de bain",
+     "value": "2 salles de bain attenantes"
+    },
+    {
+     "label": "Superficie",
+     "value": "120 m²"
+    },
+    {
+     "label": "Équipement",
+     "value": "Entièrement meublé et climatisé"
+    }
+   ],
+   "description": "Appartement grand confort avec salon spacieux, cuisine ouverte équipée, wifi haut débit et service de conciergerie.",
+   "longDescription": "Pensé pour les séjours d'affaires ou les vacances familiales, cet appartement meublé offre un cadre paisible à deux minutes des plages et des restaurants des Almadies. Ménage quotidien et groupe électrogène de secours inclus.",
+   "imageUrl": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (aménagement intérieur type)",
+   "status": "Disponible sur demande",
+   "featured": true
+  },
+  {
+   "id": "projet-r10-route-almadies",
+   "slug": "projet-r10-route-almadies",
+   "title": "Projet R+10 Almadies",
+   "badge": "PROJET EN COURS",
+   "badgeType": "progress",
+   "location": "Route des Almadies, Dakar",
+   "category": "immeubles",
+   "priceText": "Sur consultation",
+   "priceNote": "VEFA / Investissement locatif",
+   "specs": [
+    {
+     "label": "Hauteur",
+     "value": "R+10 étages"
+    },
+    {
+     "label": "Emprise foncière",
+     "value": "16,5 m × 35 m"
+    },
+    {
+     "label": "Stationnement",
+     "value": "Parking souterrain sur deux niveaux"
+    },
+    {
+     "label": "Affectation",
+     "value": "Usage mixte résidentiel et bureaux"
+    }
+   ],
+   "description": "Projet d'envergure combinant commerces en rez-de-chaussée, plateaux de bureaux au premier niveau et logements de luxe dans les étages supérieurs.",
+   "longDescription": "Une structure moderne répondant aux normes antisismiques et thermiques. Destiné aux investisseurs institutionnels et acquéreurs exigeants en recherche d'un rendement locatif pérenne sur un axe majeur de la capitale.",
+   "imageUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (rendu volumétrique 3D)",
+   "status": "Gros œuvre en phase préparatoire",
+   "featured": true
+  },
+  {
+   "id": "centre-commercial-colobane",
+   "slug": "centre-commercial-colobane",
+   "title": "Centre Commercial Colobane",
+   "badge": "CENTRE COMMERCIAL",
+   "badgeType": "commercial",
+   "location": "Colobane, Dakar",
+   "category": "commerces",
+   "priceText": "Sur consultation",
+   "priceNote": "Baux commerciaux et acquisition",
+   "specs": [
+    {
+     "label": "Lots",
+     "value": "10 commerces de 30 m²"
+    },
+    {
+     "label": "Surface totale",
+     "value": "320 m² d'emprise"
+    },
+    {
+     "label": "Aménagement",
+     "value": "Vitrine sécurisée et climatisation"
+    },
+    {
+     "label": "Accès",
+     "value": "Axe à fort trafic marchand"
+    }
+   ],
+   "description": "Complexe commercial urbain optimisé pour le commerce de détail et les services de proximité au cœur d'une zone d'activité dense.",
+   "longDescription": "Conçu pour maximiser la visibilité des enseignes et sécuriser les investissements des commerçants avec accès pompier, vidéosurveillance et gestion technique centralisée.",
+   "imageUrl": "https://images.unsplash.com/photo-1555636222-cae831e670b3?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1555636222-cae831e670b3?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (perspective architecturale)",
+   "status": "Étude d'aménagement validée",
+   "featured": true
+  },
+  {
+   "id": "villa-contemporaine-piscine-ngor",
+   "slug": "villa-contemporaine-piscine-ngor",
+   "title": "Villa contemporaine avec piscine",
+   "badge": "À VENDRE",
+   "badgeType": "sale",
+   "location": "Ngor Virage, Dakar",
+   "category": "villas",
+   "priceText": "240 000 000 FCFA",
+   "priceNote": "Prix indicatif clé en main",
+   "specs": [
+    {
+     "label": "Superficie",
+     "value": "450 m² bâtis"
+    },
+    {
+     "label": "Pièces",
+     "value": "5 chambres avec suites"
+    },
+    {
+     "label": "Extérieur",
+     "value": "Piscine à débordement et jardin"
+    },
+    {
+     "label": "Énergie",
+     "value": "Système solaire hybride intégré"
+    }
+   ],
+   "description": "Villa d'architecte aux volumes généreux bénéficiant d'une vue dégagée, de finitions marbre et d'un agencement bioclimatique.",
+   "longDescription": "Propriété d'exception réalisée avec des matériaux haut de gamme, intégrant domotique complète, cuisine d'été, chambre de service et double garage fermé.",
+   "imageUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (perspective de villa d'architecte)",
+   "status": "Livraison sur commande",
+   "featured": false
+  },
+  {
+   "id": "residence-prestige-mermoz",
+   "slug": "residence-prestige-mermoz",
+   "title": "R+7 Résidence Prestige",
+   "badge": "PROJET EN COURS",
+   "badgeType": "progress",
+   "location": "Mermoz, Dakar",
+   "category": "immeubles",
+   "priceText": "À partir de 95 000 000 FCFA",
+   "priceNote": "Appartements F4 disponibles",
+   "specs": [
+    {
+     "label": "Typologie",
+     "value": "Appartements F4"
+    },
+    {
+     "label": "Hauteur",
+     "value": "R+7 résidentiel"
+    },
+    {
+     "label": "Sécurité",
+     "value": "Contrôle d'accès biométrique"
+    },
+    {
+     "label": "Parking",
+     "value": "1 place privative par logement"
+    }
+   ],
+   "description": "Immeuble intimiste dans un quartier calme et connecté, offrant des espaces de vie familiaux avec terrasses ensoleillées.",
+   "longDescription": "Projet conçu pour répondre aux attentes des familles cherchant la proximité du centre-ville et des écoles internationales de Dakar, avec ascenseur haute vitesse et bâche à eau de secours.",
+   "imageUrl": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=1200&q=80",
+   "thumbnailUrl": "https://images.unsplash.com/photo-1577495508048-b635879837f1?auto=format&fit=crop&w=400&q=70",
+   "illustrationNotice": "Image d'illustration (perspective 3D façade)",
+   "status": "Travaux de fondation en cours",
+   "featured": false
+  }
+ ],
+ "source": "cedricbenoitdieme-sys/Lasarre-immo (main, commit d21d656)",
+ "cloud": "https://res.cloudinary.com/qcdvbg7b",
+ "company": {
+  "name": "Lasarre Immo",
+  "slogan": "Bâtir aujourd'hui, valoriser demain",
+  "phone": "+221 77 810 73 72",
+  "whatsapp": "+221 77 810 73 72",
+  "whatsappUrl": "https://wa.me/221778107372",
+  "email": "lasarregroup@gmail.com",
+  "address": "Route des Almadies",
+  "city": "Dakar",
+  "country": "Sénégal",
+  "hours": "Lundi au Vendredi : 08h30 - 18h00 | Samedi : 09h00 - 13h00",
+  "socials": {
+   "tiktok": "https://www.tiktok.com/@lasarreimmo",
+   "instagram": "https://www.instagram.com/lasarreimmo",
+   "snapchat": "https://snapchat.com/t/gpH8DNlr"
+  },
+  "legal": {
+   "rccm": "SN.DKR.2025.B.17745",
+   "ninea": "012141321",
+   "publisher": "Lasarre Immo SARL",
+   "host": "Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis"
+  }
+ },
+ "projects": [
+  {
+   "slug": "residence-lasarre-appt",
+   "legacyId": null,
+   "title": "Résidence LASARRE",
+   "type": "residence",
+   "typeLabel": "Résidence",
+   "badge": "À VENDRE",
+   "categoryBadge": "Résidence",
+   "location": "Tivaouane Peulh / Apix",
+   "statuts": [
+    "À vendre",
+    "À louer"
+   ],
+   "features": [
+    "Immeuble haut standing R+7 (rez-de-chaussée + 7 étages)",
+    "Appartements F2, F3, F4",
+    "Parking au sous-sol et au rez-de-chaussée",
+    "Rooftop aménagé avec piscine"
+   ],
+   "group": "projet",
+   "order": 0,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/render-3d-residence-lasarre-appt",
+     "publicId": "render-3d-residence-lasarre-appt",
+     "caption": "Rendu 3D du projet",
+     "step": "render-3d",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-1-residence-lasarre-appt",
+     "publicId": "etape-1-residence-lasarre-appt",
+     "caption": "Étape 1",
+     "step": "etape-1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-2-residence-lasarre-appt",
+     "publicId": "etape-2-residence-lasarre-appt",
+     "caption": "Étape 2",
+     "step": "etape-2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-3-residence-lasarre-appt",
+     "publicId": "etape-3-residence-lasarre-appt",
+     "caption": "Étape 3",
+     "step": "etape-3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-4-residence-lasarre-appt",
+     "publicId": "etape-4-residence-lasarre-appt",
+     "caption": "Étape 4",
+     "step": "etape-4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5-residence-lasarre-appt",
+     "publicId": "etape-5-residence-lasarre-appt",
+     "caption": "Étape 5",
+     "step": "etape-5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5a-residence-lasarre-appt",
+     "publicId": "etape-5a-residence-lasarre-appt",
+     "caption": "Étape 5 (suite)",
+     "step": "etape-5a",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-6-residence-lasarre-appt",
+     "publicId": "etape-6-residence-lasarre-appt",
+     "caption": "Étape 6",
+     "step": "etape-6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-7-residence-lasarre-appt",
+     "publicId": "etape-7-residence-lasarre-appt",
+     "caption": "Étape 7",
+     "step": "etape-7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-8-residence-lasarre-appt",
+     "publicId": "etape-8-residence-lasarre-appt",
+     "caption": "Étape 8",
+     "step": "etape-8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-9-residence-lasarre-appt",
+     "publicId": "etape-9-residence-lasarre-appt",
+     "caption": "Étape 9",
+     "step": "etape-9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-10-residence-lasarre-appt",
+     "publicId": "etape-10-residence-lasarre-appt",
+     "caption": "Étape 10",
+     "step": "etape-10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-11-residence-lasarre-appt",
+     "publicId": "etape-11-residence-lasarre-appt",
+     "caption": "Étape 11",
+     "step": "etape-11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-12-residence-lasarre-appt",
+     "publicId": "etape-12-residence-lasarre-appt",
+     "caption": "Étape 12",
+     "step": "etape-12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-13-residence-lasarre-appt",
+     "publicId": "etape-13-residence-lasarre-appt",
+     "caption": "Étape 13",
+     "step": "etape-13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-14-residence-lasarre-appt",
+     "publicId": "etape-14-residence-lasarre-appt",
+     "caption": "Étape 14",
+     "step": "etape-14",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-15-residence-lasarre-appt",
+     "publicId": "etape-15-residence-lasarre-appt",
+     "caption": "Étape 15",
+     "step": "etape-15",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-16-residence-lasarre-appt",
+     "publicId": "etape-16-residence-lasarre-appt",
+     "caption": "Étape 16",
+     "step": "etape-16",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-17-residence-lasarre-appt",
+     "publicId": "etape-17-residence-lasarre-appt",
+     "caption": "Étape 17",
+     "step": "etape-17",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-18-residence-lasarre-appt",
+     "publicId": "etape-18-residence-lasarre-appt",
+     "caption": "Étape 18",
+     "step": "etape-18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-19-residence-lasarre-appt",
+     "publicId": "etape-19-residence-lasarre-appt",
+     "caption": "Étape 19",
+     "step": "etape-19",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-20-residence-lasarre-appt",
+     "publicId": "etape-20-residence-lasarre-appt",
+     "caption": "Étape 20",
+     "step": "etape-20",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-21-residence-lasarre-appt",
+     "publicId": "etape-21-residence-lasarre-appt",
+     "caption": "Étape 21",
+     "step": "etape-21",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-22-residence-lasarre-appt",
+     "publicId": "etape-22-residence-lasarre-appt",
+     "caption": "Étape 22",
+     "step": "etape-22",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-23-residence-lasarre-appt",
+     "publicId": "etape-23-residence-lasarre-appt",
+     "caption": "Étape 23",
+     "step": "etape-23",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-24-residence-lasarre-appt",
+     "publicId": "etape-24-residence-lasarre-appt",
+     "caption": "Étape 24",
+     "step": "etape-24",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-25-residence-lasarre-appt",
+     "publicId": "etape-25-residence-lasarre-appt",
+     "caption": "Étape 25",
+     "step": "etape-25",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-26-residence-lasarre-appt",
+     "publicId": "etape-26-residence-lasarre-appt",
+     "caption": "Étape 26",
+     "step": "etape-26",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-finale-residence-lasarre-appt",
+     "publicId": "etape-finale-residence-lasarre-appt",
+     "caption": "Réalisation finale",
+     "step": "etape-finale",
+     "imported": true
+    }
+   ],
+   "editorial": null
+  },
+  {
+   "slug": "centre-commercial-colobane",
+   "legacyId": null,
+   "title": "Centre commercial Colobane",
+   "type": "commercial",
+   "typeLabel": "Centre commercial",
+   "badge": "CENTRE COMMERCIAL",
+   "categoryBadge": "Commercial",
+   "location": "Colobane, Dakar",
+   "statuts": [
+    "Réalisation"
+   ],
+   "features": [
+    "Complexe commercial urbain et boutiques de standing",
+    "Emplacement stratégique au cœur d'une zone d'activité dense",
+    "Suivi complet de la conception 3D aux étapes de réalisation"
+   ],
+   "group": "projet",
+   "order": 1,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/render-3d-centre-commercial-colobane",
+     "publicId": "render-3d-centre-commercial-colobane",
+     "caption": "Rendu 3D du projet",
+     "step": "render-3d",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-1-centre-commercial-colobane",
+     "publicId": "etape-1-centre-commercial-colobane",
+     "caption": "Étape 1",
+     "step": "etape-1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-2-centre-commercial-colobane",
+     "publicId": "etape-2-centre-commercial-colobane",
+     "caption": "Étape 2",
+     "step": "etape-2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-3-centre-commercial-colobane",
+     "publicId": "etape-3-centre-commercial-colobane",
+     "caption": "Étape 3",
+     "step": "etape-3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-4-centre-commercial-colobane",
+     "publicId": "etape-4-centre-commercial-colobane",
+     "caption": "Étape 4",
+     "step": "etape-4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5-centre-commercial-colobane",
+     "publicId": "etape-5-centre-commercial-colobane",
+     "caption": "Étape 5",
+     "step": "etape-5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-6-centre-commercial-colobane",
+     "publicId": "etape-6-centre-commercial-colobane",
+     "caption": "Étape 6",
+     "step": "etape-6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-7-centre-commercial-colobane",
+     "publicId": "etape-7-centre-commercial-colobane",
+     "caption": "Étape 7",
+     "step": "etape-7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-8-centre-commercial-colobane",
+     "publicId": "etape-8-centre-commercial-colobane",
+     "caption": "Étape 8",
+     "step": "etape-8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-9-centre-commercial-colobane",
+     "publicId": "etape-9-centre-commercial-colobane",
+     "caption": "Étape 9",
+     "step": "etape-9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-10-centre-commercial-colobane",
+     "publicId": "etape-10-centre-commercial-colobane",
+     "caption": "Étape 10",
+     "step": "etape-10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-11-centre-commercial-colobane",
+     "publicId": "etape-11-centre-commercial-colobane",
+     "caption": "Étape 11",
+     "step": "etape-11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-12-centre-commercial-colobane",
+     "publicId": "etape-12-centre-commercial-colobane",
+     "caption": "Étape 12",
+     "step": "etape-12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-13-centre-commercial-colobane",
+     "publicId": "etape-13-centre-commercial-colobane",
+     "caption": "Étape 13",
+     "step": "etape-13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-14-centre-commercial-colobane",
+     "publicId": "etape-14-centre-commercial-colobane",
+     "caption": "Étape 14",
+     "step": "etape-14",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-15-centre-commercial-colobane",
+     "publicId": "etape-15-centre-commercial-colobane",
+     "caption": "Étape 15",
+     "step": "etape-15",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-16-centre-commercial-colobane",
+     "publicId": "etape-16-centre-commercial-colobane",
+     "caption": "Étape 16",
+     "step": "etape-16",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-17-centre-commercial-colobane",
+     "publicId": "etape-17-centre-commercial-colobane",
+     "caption": "Étape 17",
+     "step": "etape-17",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-18-centre-commercial-colobane",
+     "publicId": "etape-18-centre-commercial-colobane",
+     "caption": "Étape 18",
+     "step": "etape-18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-finale-centre-commercial-colobane",
+     "publicId": "etape-finale-centre-commercial-colobane",
+     "caption": "Réalisation finale",
+     "step": "etape-finale",
+     "imported": true
+    }
+   ],
+   "editorial": null
+  },
+  {
+   "slug": "projet-immeuble-r5-gadaye-vdn3",
+   "legacyId": "projet-5-projet-immeuble-r5-gadaye-vdn3",
+   "title": "Projet immeuble R+5 à Gadaye - VDN3",
+   "type": "residence",
+   "typeLabel": "En cours",
+   "badge": "En cours",
+   "categoryBadge": "En cours",
+   "location": "Gadaye - VDN3, Dakar",
+   "statuts": [
+    "En cours"
+   ],
+   "features": [
+    "Immeuble d’habitation R+5 sur l’axe stratégique VDN3",
+    "Fondations robustes et maçonnerie de précision",
+    "Couverture multimédia complète (18 photos & 14 vidéos)"
+   ],
+   "group": "projet",
+   "order": 2,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791912021/1-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "1-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/2-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "2-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/3-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "3-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/4-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "4-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/5-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "5-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/6-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "6-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "7-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/8-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "8-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/9-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "9-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/10-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "10-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/11-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "11-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "12-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/13-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "13-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/14-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "14-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 14",
+     "step": "14",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/15-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "15-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 15",
+     "step": "15",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/16-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "16-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 16",
+     "step": "16",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/17-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "17-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 17",
+     "step": "17",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/18-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "18-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 18",
+     "step": "18",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/19-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "19-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 19",
+     "step": "19",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/20-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "20-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 20",
+     "step": "20",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/21-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "21-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 21",
+     "step": "21",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/22-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "22-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 22",
+     "step": "22",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/23-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "23-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 23",
+     "step": "23",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/24-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "24-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 24",
+     "step": "24",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/25-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "25-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 25",
+     "step": "25",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/26-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "26-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 26",
+     "step": "26",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/27-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "27-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 27",
+     "step": "27",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/28-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "28-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 28",
+     "step": "28",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/29-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "29-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 29",
+     "step": "29",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/30-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "30-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 30",
+     "step": "30",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/31-projet-immeuble-r5-gadaye-vdn3.jpg",
+     "publicId": "31-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 31",
+     "step": "31",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/32-projet-immeuble-r5-gadaye-vdn3.mp4",
+     "publicId": "32-projet-immeuble-r5-gadaye-vdn3",
+     "caption": "Média 32",
+     "step": "32",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "immeuble-r5-gadaye-vdn3",
+    "metaTitle": "Projet Immeuble R+5 Gadaye VDN3 | Construction Lasarre Immo",
+    "metaDescription": "Chantier d’immeuble R+5 à Gadaye - VDN3 : 32 médias dont 14 vidéos, gros œuvre de précision, fondations et appartements modernes à Dakar.",
+    "buildingType": "Immeuble d’habitation R+5 sur axe stratégique",
+    "statusText": "En cours",
+    "introTitle": "Immeuble R+5 à Gadaye : modernité sur l’axe VDN3",
+    "paragraphs": [
+     "L’axe VDN3 et le secteur de Gadaye représentent aujourd’hui l’un des secteurs les plus recherchés pour l’immobilier neuf à Dakar. Notre projet d’immeuble R+5 s’inscrit pleinement dans cette dynamique en proposant une architecture épurée et des logements lumineux adaptés aux exigences modernes.",
+     "C’est le projet le plus richement documenté de notre portefeuille avec 32 médias haute définition dont 14 vidéos de chantier. On y découvre la rigueur de nos fondations, l’alignement parfait des coffrages métalliques et la mise en place des armatures haute adhérence.",
+     "L’immeuble bénéficie d’une implantation privilégiée offrant une vue dégagée, un accès direct aux voies rapides et une conception axée sur la pérennité avec des matériaux de premier choix."
+    ],
+    "specsList": [
+     {
+      "label": "Secteur",
+      "value": "Gadaye - VDN3, Dakar"
+     },
+     {
+      "label": "Hauteur",
+      "value": "R+5"
+     },
+     {
+      "label": "Usage",
+      "value": "Résidentiel haut standing"
+     },
+     {
+      "label": "Statut",
+      "value": "En cours de gros œuvre"
+     },
+     {
+      "label": "Médias",
+      "value": "32 éléments complets (18 photos & 14 vidéos)"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Quels sont les atouts du secteur Gadaye - VDN3 pour l’investissement ?",
+      "answer": "La VDN3 permet un désengorgement majeur vers le centre de Dakar tout en offrant un cadre aéré et des valorisations foncières parmi les plus rapides de la capitale."
+     },
+     {
+      "question": "Puis-je suivre l’évolution des travaux chaque semaine ?",
+      "answer": "Oui, nous publions des mises à jour régulières et des vidéos de coulages disponibles sur nos réseaux sociaux et par contact direct."
+     },
+     {
+      "question": "Les fondations ont-elles pris en compte la nature du sol côtier ?",
+      "answer": "Absolument, les études de sol ont dimensionné des semelles adaptées avec béton hydrofugé et barrière d’étanchéité."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "residence-bellaicha-thies",
+   "legacyId": null,
+   "title": "Résidence Bellaicha, Thiès",
+   "type": "residence",
+   "typeLabel": "Résidence",
+   "badge": "RÉALISATION",
+   "categoryBadge": "Réalisation",
+   "location": "Thiès, Sénégal",
+   "statuts": [
+    "Réalisation"
+   ],
+   "features": [
+    "Immeuble résidentiel moderne à Thiès",
+    "Qualité de construction aux normes sénégalaises",
+    "Emplacement stratégique et accessible"
+   ],
+   "group": "projet",
+   "order": 3,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/render-3d-residence-bellaicha-thies",
+     "publicId": "render-3d-residence-bellaicha-thies",
+     "caption": "Rendu 3D du projet",
+     "step": "render-3d",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-1-residence-bellaicha-thies",
+     "publicId": "etape-1-residence-bellaicha-thies",
+     "caption": "Étape 1",
+     "step": "etape-1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-2-residence-bellaicha-thies",
+     "publicId": "etape-2-residence-bellaicha-thies",
+     "caption": "Étape 2",
+     "step": "etape-2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-3-residence-bellaicha-thies",
+     "publicId": "etape-3-residence-bellaicha-thies",
+     "caption": "Étape 3",
+     "step": "etape-3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-4-residence-bellaicha-thies",
+     "publicId": "etape-4-residence-bellaicha-thies",
+     "caption": "Étape 4",
+     "step": "etape-4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5-residence-bellaicha-thies",
+     "publicId": "etape-5-residence-bellaicha-thies",
+     "caption": "Étape 5",
+     "step": "etape-5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-6-residence-bellaicha-thies",
+     "publicId": "etape-6-residence-bellaicha-thies",
+     "caption": "Étape 6",
+     "step": "etape-6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-7-residence-bellaicha-thies",
+     "publicId": "etape-7-residence-bellaicha-thies",
+     "caption": "Étape 7",
+     "step": "etape-7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-8-residence-bellaicha-thies",
+     "publicId": "etape-8-residence-bellaicha-thies",
+     "caption": "Étape 8",
+     "step": "etape-8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-9-residence-bellaicha-thies",
+     "publicId": "etape-9-residence-bellaicha-thies",
+     "caption": "Étape 9",
+     "step": "etape-9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-10-residence-bellaicha-thies",
+     "publicId": "etape-10-residence-bellaicha-thies",
+     "caption": "Étape 10",
+     "step": "etape-10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-11-residence-bellaicha-thies",
+     "publicId": "etape-11-residence-bellaicha-thies",
+     "caption": "Étape 11",
+     "step": "etape-11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-finale-residence-bellaicha-thies",
+     "publicId": "etape-finale-residence-bellaicha-thies",
+     "caption": "Réalisation finale",
+     "step": "etape-finale",
+     "imported": true
+    }
+   ],
+   "editorial": null
+  },
+  {
+   "slug": "villa-liberte-6",
+   "legacyId": null,
+   "title": "Villa résidentielle Liberté 6",
+   "type": "villa",
+   "typeLabel": "Villa",
+   "badge": "RÉALISATION",
+   "categoryBadge": "Villa",
+   "location": "Liberté 6, Dakar",
+   "statuts": [
+    "Réalisation"
+   ],
+   "features": [
+    "Villa contemporaine de haut standing",
+    "Architecture moderne et finitions d’architecte",
+    "Suivi complet du gros œuvre aux finitions"
+   ],
+   "group": "projet",
+   "order": 4,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/render-villa-liberte-6",
+     "publicId": "render-villa-liberte-6",
+     "caption": "Rendu 3D du projet",
+     "step": "render",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-1-villa-liberte-6",
+     "publicId": "etape-1-villa-liberte-6",
+     "caption": "Étape 1",
+     "step": "etape-1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-2-villa-liberte-6",
+     "publicId": "etape-2-villa-liberte-6",
+     "caption": "Étape 2",
+     "step": "etape-2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-3-villa-liberte-6",
+     "publicId": "etape-3-villa-liberte-6",
+     "caption": "Étape 3",
+     "step": "etape-3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-4-villa-liberte-6",
+     "publicId": "etape-4-villa-liberte-6",
+     "caption": "Étape 4",
+     "step": "etape-4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5-villa-liberte-6",
+     "publicId": "etape-5-villa-liberte-6",
+     "caption": "Étape 5",
+     "step": "etape-5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-6-villa-liberte-6",
+     "publicId": "etape-6-villa-liberte-6",
+     "caption": "Étape 6",
+     "step": "etape-6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-7-villa-liberte-6",
+     "publicId": "etape-7-villa-liberte-6",
+     "caption": "Étape 7",
+     "step": "etape-7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-8-villa-liberte-6",
+     "publicId": "etape-8-villa-liberte-6",
+     "caption": "Étape 8",
+     "step": "etape-8",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/etape-9-villa-liberte-6.mp4",
+     "publicId": "etape-9-villa-liberte-6",
+     "caption": "Étape 9",
+     "step": "etape-9",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/etape-10-villa-liberte-6.mp4",
+     "publicId": "etape-10-villa-liberte-6",
+     "caption": "Étape 10",
+     "step": "etape-10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-11-villa-liberte-6",
+     "publicId": "etape-11-villa-liberte-6",
+     "caption": "Étape 11",
+     "step": "etape-11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-12-villa-liberte-6",
+     "publicId": "etape-12-villa-liberte-6",
+     "caption": "Étape 12",
+     "step": "etape-12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-13-villa-liberte-6",
+     "publicId": "etape-13-villa-liberte-6",
+     "caption": "Étape 13",
+     "step": "etape-13",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/etape-14-villa-liberte-6.mp4",
+     "publicId": "etape-14-villa-liberte-6",
+     "caption": "Étape 14",
+     "step": "etape-14",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-15-villa-liberte-6",
+     "publicId": "etape-15-villa-liberte-6",
+     "caption": "Étape 15",
+     "step": "etape-15",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-16-villa-liberte-6",
+     "publicId": "etape-16-villa-liberte-6",
+     "caption": "Étape 16",
+     "step": "etape-16",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-finale-villa-liberte-6",
+     "publicId": "etape-finale-villa-liberte-6",
+     "caption": "Réalisation finale",
+     "step": "etape-finale",
+     "imported": true
+    }
+   ],
+   "editorial": null
+  },
+  {
+   "slug": "villa-r1-niague",
+   "legacyId": null,
+   "title": "Villa R+1 à Niague",
+   "type": "villa",
+   "typeLabel": "Villa",
+   "badge": "RÉALISATION",
+   "categoryBadge": "Villa",
+   "location": "Niague, Sénégal",
+   "statuts": [
+    "Réalisation"
+   ],
+   "features": [
+    "Villa R+1 individuelle contemporaine",
+    "Matériaux durables et isolation renforcée",
+    "Espaces extérieurs et confort familial"
+   ],
+   "group": "projet",
+   "order": 5,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/render-villa-r1-niague",
+     "publicId": "render-villa-r1-niague",
+     "caption": "Rendu 3D du projet",
+     "step": "render",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-1-villa-r1-niague",
+     "publicId": "etape-1-villa-r1-niague",
+     "caption": "Étape 1",
+     "step": "etape-1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-2-villa-r1-niague",
+     "publicId": "etape-2-villa-r1-niague",
+     "caption": "Étape 2",
+     "step": "etape-2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-3-villa-r1-niague",
+     "publicId": "etape-3-villa-r1-niague",
+     "caption": "Étape 3",
+     "step": "etape-3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-4-villa-r1-niague",
+     "publicId": "etape-4-villa-r1-niague",
+     "caption": "Étape 4",
+     "step": "etape-4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-5-villa-r1-niague",
+     "publicId": "etape-5-villa-r1-niague",
+     "caption": "Étape 5",
+     "step": "etape-5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/etape-finale-villa-r1-niague",
+     "publicId": "etape-finale-villa-r1-niague",
+     "caption": "Réalisation finale",
+     "step": "etape-finale",
+     "imported": true
+    }
+   ],
+   "editorial": null
+  },
+  {
+   "slug": "r6-maristes",
+   "legacyId": "projet-4-r6-maristes",
+   "title": "R+6 Maristes",
+   "type": "residence",
+   "typeLabel": "En cours",
+   "badge": "En cours",
+   "categoryBadge": "En cours",
+   "location": "Maristes, Dakar",
+   "statuts": [
+    "En cours"
+   ],
+   "features": [
+    "Immeuble résidentiel haut de gamme R+6",
+    "Appartements modernes et ascenseur",
+    "Documentation vidéo détaillée des étapes de coulage"
+   ],
+   "group": "projet",
+   "order": 6,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791912114/1-r6-maristes.jpg",
+     "publicId": "1-r6-maristes",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/2-r6-maristes.mp4",
+     "publicId": "2-r6-maristes",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/3-r6-maristes.jpg",
+     "publicId": "3-r6-maristes",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/4-r6-maristes.mp4",
+     "publicId": "4-r6-maristes",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/5-r6-maristes.mp4",
+     "publicId": "5-r6-maristes",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/6-r6-maristes.mp4",
+     "publicId": "6-r6-maristes",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-r6-maristes.jpg",
+     "publicId": "7-r6-maristes",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/8-r6-maristes.mp4",
+     "publicId": "8-r6-maristes",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/9-r6-maristes.mp4",
+     "publicId": "9-r6-maristes",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/10-r6-maristes.mp4",
+     "publicId": "10-r6-maristes",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/11-r6-maristes.mp4",
+     "publicId": "11-r6-maristes",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-r6-maristes.jpg",
+     "publicId": "12-r6-maristes",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/13-r6-maristes.jpg",
+     "publicId": "13-r6-maristes",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/14-r6-maristes.jpg",
+     "publicId": "14-r6-maristes",
+     "caption": "Média 14",
+     "step": "14",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/15-r6-maristes.mp4",
+     "publicId": "15-r6-maristes",
+     "caption": "Média 15",
+     "step": "15",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/16-r6-maristes.mp4",
+     "publicId": "16-r6-maristes",
+     "caption": "Média 16",
+     "step": "16",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/17-r6-maristes.mp4",
+     "publicId": "17-r6-maristes",
+     "caption": "Média 17",
+     "step": "17",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/18-r6-maristes.mp4",
+     "publicId": "18-r6-maristes",
+     "caption": "Média 18",
+     "step": "18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/19-r6-maristes.jpg",
+     "publicId": "19-r6-maristes",
+     "caption": "Média 19",
+     "step": "19",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/20-r6-maristes.mp4",
+     "publicId": "20-r6-maristes",
+     "caption": "Média 20",
+     "step": "20",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/21-r6-maristes.mp4",
+     "publicId": "21-r6-maristes",
+     "caption": "Média 21",
+     "step": "21",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/22-r6-maristes.jpg",
+     "publicId": "22-r6-maristes",
+     "caption": "Média 22",
+     "step": "22",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/23-r6-maristes.mp4",
+     "publicId": "23-r6-maristes",
+     "caption": "Média 23",
+     "step": "23",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/24-r6-maristes.jpg",
+     "publicId": "24-r6-maristes",
+     "caption": "Média 24",
+     "step": "24",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/25-r6-maristes.jpg",
+     "publicId": "25-r6-maristes",
+     "caption": "Média 25",
+     "step": "25",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/26-r6-maristes.mp4",
+     "publicId": "26-r6-maristes",
+     "caption": "Média 26",
+     "step": "26",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "r6-maristes",
+    "metaTitle": "Chantier Immeuble R+6 Maristes | Lasarre Immo Dakar",
+    "metaDescription": "Suivi de chantier de l’immeuble d’habitation R+6 aux Maristes : 26 médias dont 16 vidéos de coulage, appartements de standing et ascenseur.",
+    "buildingType": "Immeuble résidentiel haut de gamme R+6",
+    "statusText": "En cours",
+    "introTitle": "L’immeuble résidentiel de standing R+6 aux Maristes",
+    "paragraphs": [
+     "Situé dans le quartier prisé et verdoyant des Maristes à Dakar, cet immeuble de sept niveaux (R+6) propose des logements familiaux de grand standing avec terrasses privatives, ascenseur haut de gamme et places de stationnement réservées.",
+     "Le chantier des Maristes est l’un des plus emblématiques de notre catalogue avec 26 médias disponibles, dont 16 vidéos capturant chaque étape cruciale : ferraillage des voiles d’ascenseur, pose des étaiements de sécurité, vibrage méthodique du béton prêt à l’emploi et décoffrage dans les règles de l’art.",
+     "Lasarre Immo applique ici ses standards les plus exigeants en matière d’isolation acoustique entre logements, de plomberie multicouche sans raccord encastré inaccessible et de réservations pour gaines de climatisation split inverter."
+    ],
+    "specsList": [
+     {
+      "label": "Emplacement",
+      "value": "Hann Maristes, Dakar"
+     },
+     {
+      "label": "Gabarit",
+      "value": "R+6 (rez-de-chaussée + 6 étages)"
+     },
+     {
+      "label": "Équipements",
+      "value": "Ascenseur, groupe électrogène, bâche à eau"
+     },
+     {
+      "label": "Statut",
+      "value": "Chantier en cours"
+     },
+     {
+      "label": "Preuves visuelles",
+      "value": "26 médias (10 photos & 16 vidéos réelles)"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Les appartements du R+6 Maristes sont-ils disponibles à la vente ?",
+      "answer": "Oui, une partie des lots est ouverte à la commercialisation en VEFA auprès de notre service commercial."
+     },
+     {
+      "question": "Comment s’assurer de la qualité du béton coulé ?",
+      "answer": "Des éprouvettes cylindriques sont systématiquement prélevées à chaque toupie et écrasées à 7 et 28 jours en laboratoire certifié pour vérifier la résistance à la compression."
+     },
+     {
+      "question": "Le quartier des Maristes est-il facilement accessible ?",
+      "answer": "Idéalement situé au carrefour des grands axes dakarois, il permet de rejoindre rapidement le centre-ville du Plateau ou l’aéroport."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "centre-commercial-colobane-rue-34",
+   "legacyId": "projet-3-centre-commercial-colobane-rue-34",
+   "title": "Centre commercial Colobane Rue 34",
+   "type": "commercial",
+   "typeLabel": "En cours",
+   "badge": "En cours",
+   "categoryBadge": "En cours",
+   "location": "Colobane Rue 34, Dakar",
+   "statuts": [
+    "En cours"
+   ],
+   "features": [
+    "Centre commercial urbain et boutiques modernes",
+    "Emplacement stratégique à fort flux piéton et marchand",
+    "Vidéos immersives de l’avancement du gros œuvre"
+   ],
+   "group": "projet",
+   "order": 7,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791912254/1-centre-commercial-colobane-rue-34.jpg",
+     "publicId": "1-centre-commercial-colobane-rue-34",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/2-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "2-centre-commercial-colobane-rue-34",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/3-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "3-centre-commercial-colobane-rue-34",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/4-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "4-centre-commercial-colobane-rue-34",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/5-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "5-centre-commercial-colobane-rue-34",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/6-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "6-centre-commercial-colobane-rue-34",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/7-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "7-centre-commercial-colobane-rue-34",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/8-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "8-centre-commercial-colobane-rue-34",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/9-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "9-centre-commercial-colobane-rue-34",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/10-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "10-centre-commercial-colobane-rue-34",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/11-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "11-centre-commercial-colobane-rue-34",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/12-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "12-centre-commercial-colobane-rue-34",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/13-centre-commercial-colobane-rue-34.mp4",
+     "publicId": "13-centre-commercial-colobane-rue-34",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "centre-commercial-colobane-rue-34",
+    "metaTitle": "Centre Commercial Colobane Rue 34 | BTP Lasarre Dakar",
+    "metaDescription": "Construction du centre commercial Colobane Rue 34 à Dakar : gros œuvre en milieu urbain dense, boutiques modernes et rentabilité commerciale.",
+    "buildingType": "Centre commercial urbain et boutiques de détail",
+    "statusText": "En cours",
+    "introTitle": "Un pôle marchand d’envergure au cœur de Colobane",
+    "paragraphs": [
+     "Implanté sur l’axe stratégique de la Rue 34 à Colobane, ce complexe commercial urbain est conçu pour maximiser l’attractivité des commerces de détail dans l’une des zones de chalandise les plus vivantes de Dakar. Le projet allie une architecture contemporaine à des fonctionnalités marchandes adaptées au flux piétonnier intense.",
+     "Mener un chantier de cette envergure à Colobane constitue un défi logistique que Lasarre Immo a relevé avec brio : approvisionnement nocturne en matériaux pour contourner les embouteillages urbains, blindage des fouilles en mitoyenneté immédiate et coulage continu des poteaux-poutres pour supporter les fortes charges d’exploitation.",
+     "Ce chantier fait l’objet d’une documentation vidéo particulièrement poussée (13 médias dont 12 vidéos exclusives) permettant aux investisseurs de visualiser les coulages de dalles, le montage des armatures et l’élévation progressive des niveaux commerciaux."
+    ],
+    "specsList": [
+     {
+      "label": "Localisation",
+      "value": "Colobane Rue 34, Dakar"
+     },
+     {
+      "label": "Typologie",
+      "value": "Boutiques, bureaux et surfaces commerciales"
+     },
+     {
+      "label": "Structure",
+      "value": "Portiques béton armé et dalles de forte portance"
+     },
+     {
+      "label": "Statut",
+      "value": "En cours de travaux"
+     },
+     {
+      "label": "Médias",
+      "value": "13 médias dont 12 vidéos de chantier"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Quelles sont les opportunités locatives de ce centre commercial ?",
+      "answer": "Les espaces sont modulables pour accueillir boutiques de prêt-à-porter, agences bancaires, pharmacies ou espaces de services de proximité."
+     },
+     {
+      "question": "Comment la sécurité incendie est-elle assurée dans ce secteur dense ?",
+      "answer": "Le bâtiment comprend des colonnes sèches, des issues de secours dégagées et un système de désenfumage automatique."
+     },
+     {
+      "question": "Quand la livraison commerciale est-elle prévue ?",
+      "answer": "Les travaux avancent selon le planning établi avec les copropriétaires et les réservataires des baux commerciaux."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bloc-pedago-mairie-saly",
+   "legacyId": "projet-1-bloc-pedago-mairie-saly",
+   "title": "Bloc pédagogique à la mairie de Saly",
+   "type": "public",
+   "typeLabel": "Travaux publics",
+   "badge": "Travaux publics",
+   "categoryBadge": "Travaux publics",
+   "location": "Mairie de Saly, Sénégal",
+   "statuts": [
+    "Travaux publics"
+   ],
+   "features": [
+    "Ouvrage d’utilité publique pour la commune de Saly",
+    "Construction aux normes ERP et accessibilité",
+    "Gros œuvre et finitions soignées par nos équipes"
+   ],
+   "group": "projet",
+   "order": 8,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791911852/1-bloc-pedago-mairie-saly.jpg",
+     "publicId": "1-bloc-pedago-mairie-saly",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/2-bloc-pedago-mairie-saly.jpg",
+     "publicId": "2-bloc-pedago-mairie-saly",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/3-bloc-pedago-mairie-saly.jpg",
+     "publicId": "3-bloc-pedago-mairie-saly",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/4-bloc-pedago-mairie-saly.jpg",
+     "publicId": "4-bloc-pedago-mairie-saly",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/5-bloc-pedago-mairie-saly.jpg",
+     "publicId": "5-bloc-pedago-mairie-saly",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/6-bloc-pedago-mairie-saly.jpg",
+     "publicId": "6-bloc-pedago-mairie-saly",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-bloc-pedago-mairie-saly.jpg",
+     "publicId": "7-bloc-pedago-mairie-saly",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/8-bloc-pedago-mairie-saly.jpg",
+     "publicId": "8-bloc-pedago-mairie-saly",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/9-bloc-pedago-mairie-saly.jpg",
+     "publicId": "9-bloc-pedago-mairie-saly",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/10-bloc-pedago-mairie-saly.jpg",
+     "publicId": "10-bloc-pedago-mairie-saly",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/11-bloc-pedago-mairie-saly.jpg",
+     "publicId": "11-bloc-pedago-mairie-saly",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-bloc-pedago-mairie-saly.jpg",
+     "publicId": "12-bloc-pedago-mairie-saly",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/13-bloc-pedago-mairie-saly.jpg",
+     "publicId": "13-bloc-pedago-mairie-saly",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/14-bloc-pedago-mairie-saly.jpg",
+     "publicId": "14-bloc-pedago-mairie-saly",
+     "caption": "Média 14",
+     "step": "14",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/15-bloc-pedago-mairie-saly.jpg",
+     "publicId": "15-bloc-pedago-mairie-saly",
+     "caption": "Média 15",
+     "step": "15",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/16-bloc-pedago-mairie-saly.jpg",
+     "publicId": "16-bloc-pedago-mairie-saly",
+     "caption": "Média 16",
+     "step": "16",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/17-bloc-pedago-mairie-saly.jpg",
+     "publicId": "17-bloc-pedago-mairie-saly",
+     "caption": "Média 17",
+     "step": "17",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/18-bloc-pedago-mairie-saly.jpg",
+     "publicId": "18-bloc-pedago-mairie-saly",
+     "caption": "Média 18",
+     "step": "18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/19-bloc-pedago-mairie-saly.jpg",
+     "publicId": "19-bloc-pedago-mairie-saly",
+     "caption": "Média 19",
+     "step": "19",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/20-bloc-pedago-mairie-saly.jpg",
+     "publicId": "20-bloc-pedago-mairie-saly",
+     "caption": "Média 20",
+     "step": "20",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/21-bloc-pedago-mairie-saly.mp4",
+     "publicId": "21-bloc-pedago-mairie-saly",
+     "caption": "Média 21",
+     "step": "21",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/22-bloc-pedago-mairie-saly.mp4",
+     "publicId": "22-bloc-pedago-mairie-saly",
+     "caption": "Média 22",
+     "step": "22",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "bloc-pedagogique-mairie-saly",
+    "metaTitle": "Bloc Pédagogique Mairie de Saly | BTP Lasarre Immo Sénégal",
+    "metaDescription": "Ouvrage d’utilité publique pour la commune de Saly : gros œuvre, accessibilité ERP et finitions soignées par l’entreprise générale Lasarre Immo.",
+    "buildingType": "Bâtiment d’utilité publique (ERP scolaire / municipal)",
+    "statusText": "Réalisé & Livré",
+    "introTitle": "Construction du bloc pédagogique à la mairie de Saly",
+    "paragraphs": [
+     "Dans le cadre de l’amélioration des infrastructures d’accueil et d’éducation de la commune de Saly Portudal, Lasarre Immo a été sélectionnée pour la réalisation complète du bloc pédagogique municipal. Cet ouvrage moderne a été conçu pour offrir des conditions d’apprentissage et de travail optimales aux équipes éducatives et aux apprenants de la localité.",
+     "Le chantier a impliqué une mobilisation générale de nos corps d’état : terrassements soignés sur le sol sablo-argileux de la Petite Côte, coulage des semelles et longrines en béton armé dosé à 350 kg/m³, élévation des murs en agglos pleins vibrés, et mise en œuvre d’une toiture-dalle avec étanchéité multicouche renforcée.",
+     "Les finitions ont fait l’objet d’un soin tout particulier : carrelage anti-dérapant, menuiseries en aluminium thermolaqué résistant aux embruns marins, pré-câblage réseau et installation de blocs sanitaires conformes aux normes d’accessibilité pour personnes à mobilité réduite (PMR). Ce projet compte 22 médias de suivi complet attestant de la rigueur de nos équipes."
+    ],
+    "specsList": [
+     {
+      "label": "Maître d’ouvrage",
+      "value": "Commune de Saly Portudal"
+     },
+     {
+      "label": "Type d’ouvrage",
+      "value": "Bloc scolaire et pédagogique"
+     },
+     {
+      "label": "Localisation",
+      "value": "Saly Portudal, Région de Thiès"
+     },
+     {
+      "label": "Structure",
+      "value": "Béton armé BAEL et agglos vibrés"
+     },
+     {
+      "label": "Médias documentés",
+      "value": "22 photos et vidéos de chantier"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Quelles normes de sécurité régissent ce bâtiment municipal ?",
+      "answer": "L’ouvrage respecte scrupuleusement les normes ERP (Établissements Recevant du Public) en termes de largeur des dégagements, de résistance au feu des matériaux et de ventilation naturelle."
+     },
+     {
+      "question": "Comment les équipes ont-elles traité la proximité avec l’océan ?",
+      "answer": "Un soin strict a été apporté à l’enrobage des aciers (4 cm minimum) et à l’application de peintures extérieures anti-salines pour prévenir la corrosion."
+     },
+     {
+      "question": "Quelle a été la durée du chantier ?",
+      "answer": "L’ouvrage a été mené à terme dans le respect scrupuleux du calendrier contractuel de 8 mois fixé par la commune."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "bloc-scientifique-lycee-saly",
+   "legacyId": "projet-2-bloc-scientifique-lycee-saly",
+   "title": "Bloc scientifique lycée Saly",
+   "type": "public",
+   "typeLabel": "En cours",
+   "badge": "En cours",
+   "categoryBadge": "En cours",
+   "location": "Lycée de Saly, Sénégal",
+   "statuts": [
+    "En cours"
+   ],
+   "features": [
+    "Infrastructures scolaires & laboratoires scientifiques",
+    "Structure béton armé conforme aux exigences techniques",
+    "Suivi de chantier rigoureux et respect des plannings"
+   ],
+   "group": "projet",
+   "order": 9,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791912348/1-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "1-bloc-scientifique-lycee-saly",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/2-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "2-bloc-scientifique-lycee-saly",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/3-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "3-bloc-scientifique-lycee-saly",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/4-bloc-scientifique-lycee-saly.mp4",
+     "publicId": "4-bloc-scientifique-lycee-saly",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/5-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "5-bloc-scientifique-lycee-saly",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/6-bloc-scientifique-lycee-saly.mp4",
+     "publicId": "6-bloc-scientifique-lycee-saly",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "7-bloc-scientifique-lycee-saly",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/8-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "8-bloc-scientifique-lycee-saly",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/9-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "9-bloc-scientifique-lycee-saly",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/10-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "10-bloc-scientifique-lycee-saly",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/11-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "11-bloc-scientifique-lycee-saly",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-bloc-scientifique-lycee-saly.jpg",
+     "publicId": "12-bloc-scientifique-lycee-saly",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "bloc-scientifique-lycee-saly",
+    "metaTitle": "Bloc Scientifique Lycée de Saly | Travaux Publics Lasarre",
+    "metaDescription": "Construction des laboratoires et salles de sciences du lycée de Saly : génie civil, paillasses techniques et installations électriques par Lasarre Immo.",
+    "buildingType": "Infrastructures scolaires & laboratoires scientifiques",
+    "statusText": "Chantier Réalisé / Livré",
+    "introTitle": "Un pôle scientifique moderne pour la jeunesse de Saly",
+    "paragraphs": [
+     "Le bloc scientifique du lycée de Saly représente un investissement éducatif majeur pour la Petite Côte. Ce complexe réunit plusieurs salles de travaux pratiques de physique-chimie et de sciences de la vie et de la terre (SVT), intégrant des spécifications techniques très rigoureuses.",
+     "Au-delà de la solidité structurelle du bâtiment en béton armé, nos équipes ont coordonné les lots techniques spécifiques : paillasses carrelées résistantes aux agents chimiques, réseaux d’adduction d’eau et de gaz sécurisés, hottes d’évacuation et tableau électrique divisionnaire avec disjoncteurs différentiels haute sensibilité.",
+     "Le suivi photographique et vidéo (12 médias) témoigne du respect scrupuleux des étapes de coulage des poutres maîtresses, du ferraillage des planchers et de l’intégration des fluides techniques nécessaires au fonctionnement autonome des laboratoires."
+    ],
+    "specsList": [
+     {
+      "label": "Destination",
+      "value": "Lycée public de Saly"
+     },
+     {
+      "label": "Lots réalisés",
+      "value": "Gros œuvre, paillasses, électricité & plomberie"
+     },
+     {
+      "label": "Zone",
+      "value": "Saly, Département de Mbour"
+     },
+     {
+      "label": "Capacité",
+      "value": "Plusieurs promotions d’élèves scientifiques"
+     },
+     {
+      "label": "Documentation",
+      "value": "12 médias haute définition avec vidéos"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Quelles précautions particulières pour un laboratoire de lycée ?",
+      "answer": "Nous avons intégré des bacs de rétention pour eaux usées techniques, des robinets d’arrêt d’urgence et des revêtements muraux lessivables."
+     },
+     {
+      "question": "Les installations électriques sont-elles sécurisées ?",
+      "answer": "Oui, une mise à la terre indépendante avec piquet de terre à faible résistance a été installée pour protéger les instruments de mesure."
+     },
+     {
+      "question": "Peut-on visiter les réalisations de Saly ?",
+      "answer": "Les visites extérieures sont possibles en accord avec l’administration communale et nos conducteurs de travaux locaux."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "alarm-anti-intrusion",
+   "legacyId": "projet-6-alarm-anti-intrusion",
+   "title": "Alarme anti-intrusion",
+   "type": "expertise",
+   "typeLabel": "Sécurité",
+   "badge": "Sécurité",
+   "categoryBadge": "Sécurité",
+   "location": "Dakar & Régions",
+   "statuts": [
+    "Sécurité"
+   ],
+   "features": [
+    "Système d’alarme électronique anti-intrusion connecté",
+    "Détecteurs volumétriques, sirènes et télésurveillance",
+    "Installation et paramétrage technique certifiés"
+   ],
+   "group": "expertise",
+   "order": 10,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791910341/1-alarm-anti-intrusion.jpg",
+     "publicId": "1-alarm-anti-intrusion",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/2-alarm-anti-intrusion.mp4",
+     "publicId": "2-alarm-anti-intrusion",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/3-alarm-anti-intrusion.mp4",
+     "publicId": "3-alarm-anti-intrusion",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/4-alarm-anti-intrusion.mp4",
+     "publicId": "4-alarm-anti-intrusion",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/5-alarm-anti-intrusion.mp4",
+     "publicId": "5-alarm-anti-intrusion",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/6-alarm-anti-intrusion.mp4",
+     "publicId": "6-alarm-anti-intrusion",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/7-alarm-anti-intrusion.mp4",
+     "publicId": "7-alarm-anti-intrusion",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/8-alarm-anti-intrusion.mp4",
+     "publicId": "8-alarm-anti-intrusion",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/9-alarm-anti-intrusion.mp4",
+     "publicId": "9-alarm-anti-intrusion",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/10-alarm-anti-intrusion.jpg",
+     "publicId": "10-alarm-anti-intrusion",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/11-alarm-anti-intrusion.mp4",
+     "publicId": "11-alarm-anti-intrusion",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-alarm-anti-intrusion.jpg",
+     "publicId": "12-alarm-anti-intrusion",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/13-alarm-anti-intrusion.jpg",
+     "publicId": "13-alarm-anti-intrusion",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/14-alarm-anti-intrusion.jpg",
+     "publicId": "14-alarm-anti-intrusion",
+     "caption": "Média 14",
+     "step": "14",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/15-alarm-anti-intrusion.jpg",
+     "publicId": "15-alarm-anti-intrusion",
+     "caption": "Média 15",
+     "step": "15",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/16-alarm-anti-intrusion.mp4",
+     "publicId": "16-alarm-anti-intrusion",
+     "caption": "Média 16",
+     "step": "16",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/17-alarm-anti-intrusion.mp4",
+     "publicId": "17-alarm-anti-intrusion",
+     "caption": "Média 17",
+     "step": "17",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/18-alarm-anti-intrusion.mp4",
+     "publicId": "18-alarm-anti-intrusion",
+     "caption": "Média 18",
+     "step": "18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/19-alarm-anti-intrusion.jpg",
+     "publicId": "19-alarm-anti-intrusion",
+     "caption": "Média 19",
+     "step": "19",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/20-alarm-anti-intrusion.mp4",
+     "publicId": "20-alarm-anti-intrusion",
+     "caption": "Média 20",
+     "step": "20",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "alarme-anti-intrusion",
+    "metaTitle": "Alarme Anti-Intrusion & Sécurité | Expertise BTP Lasarre Immo",
+    "metaDescription": "Installation de systèmes d’alarme anti-intrusion électroniques à Dakar : détecteurs, sirènes connectées, télésurveillance et protection résidentielle.",
+    "buildingType": "Lot technique spécialisé : Sécurité électronique & Alarmes",
+    "statusText": "Réalisé",
+    "introTitle": "Protection électronique et alarmes connectées pour vos bâtiments",
+    "paragraphs": [
+     "La sécurité des biens et des personnes est indissociable d’une construction moderne à Dakar. Au-delà du gros œuvre, Lasarre Immo dispose d’un pôle d’ingénierie sécurité dédié à l’installation d’alarmes anti-intrusion de haute technicité.",
+     "Notre intervention comprend le diagnostic de vulnérabilité du bâtiment, l’implantation stratégique de détecteurs volumétriques infrarouges et micro-ondes, de contacts d’ouverture magnétiques sur les portes et fenêtres, ainsi que de sirènes intérieures et extérieures auto-alimentées.",
+     "Le système est interconnecté à des centrales IP et GSM permettant la notification instantanée sur smartphone en cas de tentative d’effraction, avec possibilité de raccordement à un centre de télésurveillance 24h/24. 20 médias documentent nos réalisations techniques."
+    ],
+    "specsList": [
+     {
+      "label": "Technologie",
+      "value": "Détection volumétrique & périmétrique"
+     },
+     {
+      "label": "Connectivité",
+      "value": "Module double SIM 4G + IP Fibre"
+     },
+     {
+      "label": "Application mobile",
+      "value": "Armement / désarmement et alertes temps réel"
+     },
+     {
+      "label": "Statut",
+      "value": "Réalisé & opérationnel"
+     },
+     {
+      "label": "Galerie",
+      "value": "20 médias (photos et vidéos)"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Le système fonctionne-t-il pendant les coupures de courant ?",
+      "answer": "Oui, chaque centrale et sirène dispose de batteries de secours assurant plus de 48 heures d’autonomie complète."
+     },
+     {
+      "question": "L’alarme peut-elle être installée dans une maison déjà construite ?",
+      "answer": "Oui, nous proposons des systèmes hybrides (filaires et sans-fil sécurisés par protocole radio chiffré) ne nécessitant aucune saignée destructrice."
+     },
+     {
+      "question": "Peut-on combiner l’alarme avec des caméras ?",
+      "answer": "Parfaitement, nos alarmes s’interfacent avec nos systèmes de vidéosurveillance pour lever le doute visuel en direct sur votre téléphone."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "solaire",
+   "legacyId": "projet-7-solaire",
+   "title": "Solaire",
+   "type": "expertise",
+   "typeLabel": "Énergie",
+   "badge": "Énergie",
+   "categoryBadge": "Énergie",
+   "location": "Dakar & Régions",
+   "statuts": [
+    "Énergie"
+   ],
+   "features": [
+    "Installation photovoltaïque hybride avec parc de batteries",
+    "Onduleurs intelligents et autonomie énergétique",
+    "Réduction significative de la facture électrique"
+   ],
+   "group": "expertise",
+   "order": 11,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791910242/4-solaire.jpg",
+     "publicId": "4-solaire",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/1-solaire.jpg",
+     "publicId": "1-solaire",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/2-solaire.mp4",
+     "publicId": "2-solaire",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/3-solaire.mp4",
+     "publicId": "3-solaire",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/5-solaire.jpg",
+     "publicId": "5-solaire",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/6-solaire.jpg",
+     "publicId": "6-solaire",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-solaire.jpg",
+     "publicId": "7-solaire",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/8-solaire.mp4",
+     "publicId": "8-solaire",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/9-solaire.jpg",
+     "publicId": "9-solaire",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "solaire",
+    "metaTitle": "Installations Solaires Photovoltaïques | Énergie Lasarre Dakar",
+    "metaDescription": "Énergie solaire hybride au Sénégal : panneaux photovoltaïques, onduleurs, batteries lithium et réduction de facture d’électricité par Lasarre Immo.",
+    "buildingType": "Lot technique spécialisé : Énergie Solaire & Autonomie",
+    "statusText": "Réalisé",
+    "introTitle": "L’autonomie énergétique solaire pour villas et immeubles à Dakar",
+    "paragraphs": [
+     "Face aux coûts croissants de l’électricité et aux fluctuations du réseau, l’intégration d’une installation solaire photovoltaïque hybride est un investissement stratégique au Sénégal. Lasarre Immo conçoit et dimensionne des solutions solaires robustes et évolutives.",
+     "Nous utilisons des panneaux monocristallins à haut rendement, des onduleurs hybrides intelligents et des batteries au lithium (LiFePO4) garantissant une durée de vie supérieure à 10 ans. Le système alimente en priorité les charges critiques (éclairage, réfrigération, surpresseur d’eau, sécurité) puis bascule automatiquement sur le réseau ou les batteries.",
+     "Cette expertise documentée par 9 médias démontre notre capacité à rendre les bâtiments autonomes, écologiques et économiques au quotidien."
+    ],
+    "specsList": [
+     {
+      "label": "Puissance crête",
+      "value": "De 3 kWc à plus de 20 kWc sur mesure"
+     },
+     {
+      "label": "Stockage",
+      "value": "Batteries Lithium-Fer-Phosphate (LiFePO4)"
+     },
+     {
+      "label": "Économie constatée",
+      "value": "Jusqu’à 70% de réduction sur la facture Senelec"
+     },
+     {
+      "label": "Statut",
+      "value": "Réalisé"
+     },
+     {
+      "label": "Documentation",
+      "value": "9 médias réels documentés"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Quelle est la durée de vie des panneaux solaires au Sénégal ?",
+      "answer": "Nos panneaux sont garantis avec un rendement supérieur à 80% au bout de 25 ans d’exploitation sous climat tropical."
+     },
+     {
+      "question": "Le système peut-il faire tourner les climatiseurs ?",
+      "answer": "Oui, sous réserve d’un dimensionnement adéquat de la puissance de l’onduleur et de la capacité du banc de batteries lithium."
+     },
+     {
+      "question": "Comment s’effectue la maintenance ?",
+      "answer": "La maintenance est minime : un dépoussiérage régulier des panneaux à l’eau claire et une vérification annuelle des connexions."
+     }
+    ]
+   }
+  },
+  {
+   "slug": "securite-et-videos-surveillance",
+   "legacyId": "projet-8-securite-et-videos-surveillance",
+   "title": "Sécurité et vidéosurveillance",
+   "type": "expertise",
+   "typeLabel": "Vidéosurveillance",
+   "badge": "Vidéosurveillance",
+   "categoryBadge": "Vidéosurveillance",
+   "location": "Dakar & Régions",
+   "statuts": [
+    "Vidéosurveillance"
+   ],
+   "features": [
+    "Caméras IP haute résolution et vision nocturne",
+    "Enregistreur NVR avec accès mobile à distance 24/7",
+    "Protection intégrale pour résidences et commerces"
+   ],
+   "group": "expertise",
+   "order": 12,
+   "media": [
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/v1791907639/1-securite-et-videos-surveillance.jpg",
+     "publicId": "1-securite-et-videos-surveillance",
+     "caption": "Média 1",
+     "step": "1",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/2-securite-et-videos-surveillance.jpg",
+     "publicId": "2-securite-et-videos-surveillance",
+     "caption": "Média 2",
+     "step": "2",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/3-securite-et-videos-surveillance.jpg",
+     "publicId": "3-securite-et-videos-surveillance",
+     "caption": "Média 3",
+     "step": "3",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/4-securite-et-videos-surveillance.mp4",
+     "publicId": "4-securite-et-videos-surveillance",
+     "caption": "Média 4",
+     "step": "4",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/5-securite-et-videos-surveillance.mp4",
+     "publicId": "5-securite-et-videos-surveillance",
+     "caption": "Média 5",
+     "step": "5",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/6-securite-et-videos-surveillance.jpg",
+     "publicId": "6-securite-et-videos-surveillance",
+     "caption": "Média 6",
+     "step": "6",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/7-securite-et-videos-surveillance.jpg",
+     "publicId": "7-securite-et-videos-surveillance",
+     "caption": "Média 7",
+     "step": "7",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/8-securite-et-videos-surveillance.jpg",
+     "publicId": "8-securite-et-videos-surveillance",
+     "caption": "Média 8",
+     "step": "8",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/9-securite-et-videos-surveillance.jpg",
+     "publicId": "9-securite-et-videos-surveillance",
+     "caption": "Média 9",
+     "step": "9",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/10-securite-et-videos-surveillance.jpg",
+     "publicId": "10-securite-et-videos-surveillance",
+     "caption": "Média 10",
+     "step": "10",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/11-securite-et-videos-surveillance.mp4",
+     "publicId": "11-securite-et-videos-surveillance",
+     "caption": "Média 11",
+     "step": "11",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/12-securite-et-videos-surveillance.jpg",
+     "publicId": "12-securite-et-videos-surveillance",
+     "caption": "Média 12",
+     "step": "12",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/13-securite-et-videos-surveillance.mp4",
+     "publicId": "13-securite-et-videos-surveillance",
+     "caption": "Média 13",
+     "step": "13",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/14-securite-et-videos-surveillance.jpg",
+     "publicId": "14-securite-et-videos-surveillance",
+     "caption": "Média 14",
+     "step": "14",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/15-securite-et-videos-surveillance.mp4",
+     "publicId": "15-securite-et-videos-surveillance",
+     "caption": "Média 15",
+     "step": "15",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/16-securite-et-videos-surveillance.jpg",
+     "publicId": "16-securite-et-videos-surveillance",
+     "caption": "Média 16",
+     "step": "16",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/17-securite-et-videos-surveillance.mp4",
+     "publicId": "17-securite-et-videos-surveillance",
+     "caption": "Média 17",
+     "step": "17",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/18-securite-et-videos-surveillance.jpg",
+     "publicId": "18-securite-et-videos-surveillance",
+     "caption": "Média 18",
+     "step": "18",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/19-securite-et-videos-surveillance.jpg",
+     "publicId": "19-securite-et-videos-surveillance",
+     "caption": "Média 19",
+     "step": "19",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/20-securite-et-videos-surveillance.mp4",
+     "publicId": "20-securite-et-videos-surveillance",
+     "caption": "Média 20",
+     "step": "20",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/21-securite-et-videos-surveillance.mp4",
+     "publicId": "21-securite-et-videos-surveillance",
+     "caption": "Média 21",
+     "step": "21",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/22-securite-et-videos-surveillance.jpg",
+     "publicId": "22-securite-et-videos-surveillance",
+     "caption": "Média 22",
+     "step": "22",
+     "imported": true
+    },
+    {
+     "type": "video",
+     "url": "https://res.cloudinary.com/qcdvbg7b/video/upload/23-securite-et-videos-surveillance.mp4",
+     "publicId": "23-securite-et-videos-surveillance",
+     "caption": "Média 23",
+     "step": "23",
+     "imported": true
+    },
+    {
+     "type": "image",
+     "url": "https://res.cloudinary.com/qcdvbg7b/image/upload/24-securite-et-videos-surveillance.jpg",
+     "publicId": "24-securite-et-videos-surveillance",
+     "caption": "Média 24",
+     "step": "24",
+     "imported": true
+    }
+   ],
+   "editorial": {
+    "legacySlug": "securite-videosurveillance",
+    "metaTitle": "Sécurité & Vidéosurveillance IP | BTP Lasarre Immo Dakar",
+    "metaDescription": "Vidéosurveillance haute définition à Dakar : caméras IP vision nocturne, enregistreurs NVR, câblage professionnel et consultation à distance.",
+    "buildingType": "Lot technique spécialisé : Vidéosurveillance & Courants Faibles",
+    "statusText": "Réalisé",
+    "introTitle": "Vidéosurveillance professionnelle et contrôle visuel continu",
+    "paragraphs": [
+     "La vidéosurveillance moderne constitue le premier rempart dissuasif pour les résidences, chantiers, entrepôts et centres commerciaux à Dakar. Lasarre Immo déploie des infrastructures complètes de caméras IP haute résolution (4K / Full HD) avec technologie DarkFighter pour une vision nocturne couleur ultra-précise.",
+     "Nos techniciens assurent le tirage des câbles réseau blindés (Cat6/Cat7), l’installation de baies de brassage avec switchs PoE, et le paramétrage d’enregistreurs NVR sécurisés avec disques durs de qualité surveillance industrielle (Western Digital Purple).",
+     "Les propriétaires et gestionnaires bénéficient d’une consultation vidéo fluide en temps réel sur smartphone, tablette ou ordinateur où qu’ils se trouvent dans le monde, avec alertes intelligentes en cas de franchissement de ligne ou de détection humaine."
+    ],
+    "specsList": [
+     {
+      "label": "Résolution",
+      "value": "Caméras IP 4MP à 4K Ultra HD"
+     },
+     {
+      "label": "Vision nocturne",
+      "value": "Infrarouge intelligent et éclairage LED couleur"
+     },
+     {
+      "label": "Accès distant",
+      "value": "Application mobile sécurisée P2P"
+     },
+     {
+      "label": "Statut",
+      "value": "Réalisé"
+     },
+     {
+      "label": "Médias",
+      "value": "Documentation photo et vidéo complète"
+     }
+    ],
+    "faq": [
+     {
+      "question": "Puis-je consulter les caméras depuis l’étranger ?",
+      "answer": "Oui, une simple connexion Internet sur votre téléphone vous permet de visualiser les flux en direct et de relire les enregistrements archivés."
+     },
+     {
+      "question": "Combien de jours d’enregistrement sont conservés ?",
+      "answer": "Selon la capacité des disques durs installés, nous dimensionnons les enregistrements pour une rétention de 15 à 45 jours continus."
+     },
+     {
+      "question": "Les caméras résistent-elles aux intempéries dakaroises ?",
+      "answer": "Toutes nos caméras extérieures sont certifiées IP67, étanches à la poussière et aux fortes pluies d’hivernage."
+     }
+    ]
+   }
+  }
+ ],
+ "services": [
+  {
+   "id": "construction",
+   "title": "Construction",
+   "category": "Construction",
+   "offerings": [
+    "Villas",
+    "Immeubles R+1 à R+10",
+    "Résidences",
+    "Bâtiments commerciaux"
+   ],
+   "shortDesc": "Villas, immeubles R+1 à R+10, résidences privées et bâtiments commerciaux à Dakar.",
+   "fullDesc": "Prise en charge intégrale de la construction d'ouvrages neufs au Sénégal, du terrassement jusqu'à la livraison clé en main avec garantie décennale.",
+   "iconName": "hard-hat",
+   "coverImage": "https://images.unsplash.com/photo-1541971875076-8f970d573be6?auto=format&fit=crop&w=1200&q=80",
+   "realizations": [
+    {
+     "id": "c-1",
+     "title": "Villa contemporaine R+1 avec piscine",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Second œuvre",
+     "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+     "description": "Élévation structurelle, isolation thermique renforcée et aménagement des terrasses avec vue dégagée."
+    },
+    {
+     "id": "c-2",
+     "title": "Immeuble résidentiel R+7 avec sous-sol",
+     "location": "Ngor Virage, Dakar",
+     "phase": "Chantier en cours · Élévation R+5",
+     "imageUrl": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+     "description": "Coulage de planchers dalle pleine, poteaux porteurs et cages d'ascenseurs conformes aux normes parasismiques."
+    },
+    {
+     "id": "c-3",
+     "title": "Complexe commercial & bureaux professionnels",
+     "location": "Diamniadio, Dakar",
+     "phase": "Chantier en cours · Gros œuvre",
+     "imageUrl": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+     "description": "Structure béton armé à grande portée pour plateaux de bureaux modulables et galeries marchandes."
+    }
+   ]
+  },
+  {
+   "id": "etudes-conception",
+   "title": "Études & conception",
+   "category": "Études & conception",
+   "offerings": [
+    "Plans architecturaux",
+    "Plans béton armé",
+    "Études techniques",
+    "3D",
+    "Métré"
+   ],
+   "shortDesc": "Plans d'architecte, calculs structure béton armé, modélisations 3D et métrés quantitatifs.",
+   "fullDesc": "Bureau d'études intégré assurant la conception technique, les notes de calcul certifiées et les démarches d'autorisation de construire.",
+   "iconName": "compass",
+   "coverImage": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "ec-1",
+     "title": "Modélisation 3D photoréaliste & plans de masse",
+     "location": "Mermoz, Dakar",
+     "phase": "Étude validée · Permis délivré",
+     "imageUrl": "https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=1200&q=80",
+     "description": "Conception bioclimatique adaptée au vent marin, simulation d'ensoleillement et rendus immersifs 3D."
+    },
+    {
+     "id": "ec-2",
+     "title": "Notes de calcul & plans de ferraillage certifiés",
+     "location": "Point E, Dakar",
+     "phase": "Phase exécution structurelle",
+     "imageUrl": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+     "description": "Dimensionnement des fondations sur pieux et radier général selon les Eurocodes et les règles BAEL 91."
+    },
+    {
+     "id": "ec-3",
+     "title": "Métré estimatif & dossier de consultation des entreprises",
+     "location": "Plateau, Dakar",
+     "phase": "Chiffrage & planification",
+     "imageUrl": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1200&q=80",
+     "description": "Quantification exhaustive des aciers, bétons et finitions pour un budget maîtrisé dès le lancement."
+    }
+   ]
+  },
+  {
+   "id": "gros-oeuvre",
+   "title": "Gros œuvre",
+   "category": "Gros œuvre",
+   "offerings": [
+    "Terrassement",
+    "Fondations",
+    "Ferraillage",
+    "Coffrage",
+    "Maçonnerie",
+    "Bétonnage"
+   ],
+   "shortDesc": "Terrassement, fondations profondes, ferraillage haute adhérence, coffrage et bétonnage.",
+   "fullDesc": "Exécution rigoureuse de l'ossature du bâtiment par nos équipes de maçons et coffreurs expérimentés, avec contrôles de résistance du béton.",
+   "iconName": "layers",
+   "coverImage": "https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "go-1",
+     "title": "Coulage de radier général & fondations spéciales",
+     "location": "Mamelles, Dakar",
+     "phase": "Chantier en cours · Fondations",
+     "imageUrl": "https://images.unsplash.com/photo-1590486803833-1c5dc8ddd4c8?auto=format&fit=crop&w=1200&q=80",
+     "description": "Mise en place de nappe de ferraillage croisée et coulage de béton B25 hydrofugé à la toupie avec pompe."
+    },
+    {
+     "id": "go-2",
+     "title": "Ferraillage de voiles & poteaux raidisseurs",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Élévation",
+     "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+     "description": "Aciers FeE500 haute adhérence ligaturés avec respect strict des enrobages minimaux en zone littorale."
+    },
+    {
+     "id": "go-3",
+     "title": "Coffrage soigné & coulage plancher dalle pleine",
+     "location": "Yoff, Dakar",
+     "phase": "Chantier en cours · Plancher R+2",
+     "imageUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=80",
+     "description": "Étaiement métallique de précision et vibration mécanique du béton pour un décoffrage lisse sans nids de gravier."
+    }
+   ]
+  },
+  {
+   "id": "electricite",
+   "title": "Électricité",
+   "category": "Électricité",
+   "offerings": [
+    "Installation électrique",
+    "Éclairage",
+    "Courant fort",
+    "Courant faible",
+    "Réseaux"
+   ],
+   "shortDesc": "Tableaux généraux, éclairage architectural, colonnes montantes et câblage réseau.",
+   "fullDesc": "Installations électriques conformes à la norme NF C 15-100 garantissant la protection des personnes, la continuité de service et la gestion écoénergétique.",
+   "iconName": "zap",
+   "coverImage": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "el-1",
+     "title": "Armoire électrique de distribution générale (TGBT)",
+     "location": "Fann Résidence, Dakar",
+     "phase": "Chantier en cours · Raccordement TGBT",
+     "imageUrl": "https://images.unsplash.com/photo-1621905251189-08b45d6a269e?auto=format&fit=crop&w=1200&q=80",
+     "description": "Équilibrage des phases triphasées, disjoncteurs magnétothermiques différentiels et parafoudres de type 2."
+    },
+    {
+     "id": "el-2",
+     "title": "Tirage de gaines ICTA & chemins de câbles",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Câblage encastré",
+     "imageUrl": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=1200&q=80",
+     "description": "Passage des conducteurs cuivre HO7V-U et câblage blindé RJ45 catégorie 6A pour réseau informatique Gigabit."
+    },
+    {
+     "id": "el-3",
+     "title": "Éclairage architectural & gorges lumineuses LED",
+     "location": "Ngor, Dakar",
+     "phase": "Finitions d'éclairage",
+     "imageUrl": "https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&w=1200&q=80",
+     "description": "Profilés LED encastrés dimmables avec alimentation protégée et ambiances lumineuses par zone."
+    }
+   ]
+  },
+  {
+   "id": "domotique",
+   "title": "Domotique",
+   "category": "Domotique",
+   "offerings": [
+    "Maison intelligente",
+    "Automatisation",
+    "Éclairage connecté",
+    "Climatisation connectée",
+    "Commandes à distance"
+   ],
+   "shortDesc": "Maison intelligente, scénarios d'ambiance, gestion centralisée et pilotage sur smartphone.",
+   "fullDesc": "Automatisation complète de votre résidence : contrôle vocal, gestion des stores motorisés, délestage intelligent et régulation thermique à distance.",
+   "iconName": "cpu",
+   "coverImage": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "dm-1",
+     "title": "Écran tactile mural de supervision KNX / Zigbee",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Programmation",
+     "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=80",
+     "description": "Supervision centralisée de l'éclairage, de l'arrosage automatique et de l'état des accès en temps réel."
+    },
+    {
+     "id": "dm-2",
+     "title": "Gestion connectée des climatiseurs & consommations",
+     "location": "Somone, Petite Côte",
+     "phase": "Installation terminée · Mise en service",
+     "imageUrl": "https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80",
+     "description": "Thermostats d'ambiance connectés permettant d'abaisser la consommation électrique de 35% en période de pointe."
+    },
+    {
+     "id": "dm-3",
+     "title": "Scénarios départ / arrivée avec volets motorisés",
+     "location": "Mermoz, Dakar",
+     "phase": "Chantier en cours · Intégration",
+     "imageUrl": "https://images.unsplash.com/photo-1507646227500-4d389b0012be?auto=format&fit=crop&w=1200&q=80",
+     "description": "Fermeture synchronisée de l'ensemble des ouvrants et activation du mode éco d'une simple pression sur interrupteur tactile."
+    }
+   ]
+  },
+  {
+   "id": "securite-videosurveillance",
+   "title": "Sécurité & vidéosurveillance",
+   "category": "Sécurité & vidéosurveillance",
+   "offerings": [
+    "Caméras IP",
+    "Vidéosurveillance",
+    "Alarme",
+    "Contrôle d’accès",
+    "Interphone",
+    "Détection"
+   ],
+   "shortDesc": "Caméras IP 4K, enregistreurs NVR, alarmes périmétriques et contrôles d'accès par badge/biométrie.",
+   "fullDesc": "Protection physique et électronique de vos résidences et immeubles professionnels : levée de doute vidéo à distance 24/7 et détection anti-intrusion.",
+   "iconName": "shield-check",
+   "coverImage": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "sec-1",
+     "title": "Réseau de caméras IP 4K avec vision nocturne ColorVu",
+     "location": "Ngor Virage, Dakar",
+     "phase": "Chantier en cours · Raccordement NVR",
+     "imageUrl": "https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1200&q=80",
+     "description": "Surveillance périmétrique avec détection intelligente de franchissement de ligne et alerte push smartphone."
+    },
+    {
+     "id": "sec-2",
+     "title": "Contrôle d'accès par badge RFID & lecteur biométrique",
+     "location": "Plateau, Dakar",
+     "phase": "Mise en service · Hall d'entrée",
+     "imageUrl": "https://images.unsplash.com/photo-1508739773434-c26b3d09e071?auto=format&fit=crop&w=1200&q=80",
+     "description": "Gâche électrique haute résistance 500 kg et journalisation des entrées pour immeuble de standing."
+    },
+    {
+     "id": "sec-3",
+     "title": "Visiophone connecté & platine de rue anti-vandale",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Pose terminal",
+     "imageUrl": "https://images.unsplash.com/photo-1558002038-1055907df827?auto=format&fit=crop&w=1200&q=80",
+     "description": "Écran tactile intérieur avec renvoi d'appel vidéo sur mobile pour ouvrir le portail même en déplacement."
+    }
+   ]
+  },
+  {
+   "id": "plomberie-sanitaire",
+   "title": "Plomberie & sanitaire",
+   "category": "Plomberie & sanitaire",
+   "offerings": [
+    "Plomberie",
+    "Sanitaires",
+    "Chauffe-eau",
+    "Pompes",
+    "Réservoirs",
+    "Surpresseurs"
+   ],
+   "shortDesc": "Réseaux d'alimentation en eau, surpresseurs silencieux, réservoirs tampons et sanitaires de luxe.",
+   "fullDesc": "Génie hydraulique du bâtiment garantissant une pression d'eau constante à tous les étages, sans bruit parasite ni risque de refoulement.",
+   "iconName": "droplets",
+   "coverImage": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "pl-1",
+     "title": "Robinetterie encastrée & douches à l'italienne",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Pose sanitaire",
+     "imageUrl": "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1200&q=80",
+     "description": "Corps d'encastrement thermostatiques, caniveaux inox avec étanchéité sous carrelage par natte Schluter."
+    },
+    {
+     "id": "pl-2",
+     "title": "Collecteurs multicouche & réseaux hydrofuges",
+     "location": "Fann Hock, Dakar",
+     "phase": "Phase tubage & tests pression",
+     "imageUrl": "https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=1200&q=80",
+     "description": "Distribution en tube multicouche sans raccord inaccessible dans la dalle, testée à 10 bars pendant 24h."
+    },
+    {
+     "id": "pl-3",
+     "title": "Système surpresseur double pompe & réserve 5 000L",
+     "location": "Yoff APECSY, Dakar",
+     "phase": "Chantier en cours · Local technique",
+     "imageUrl": "https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80",
+     "description": "Surpresseurs à vitesse variable inverter assurant une autonomie complète même lors de coupures de réseau."
+    }
+   ]
+  },
+  {
+   "id": "energie-solaire",
+   "title": "Énergie solaire",
+   "category": "Énergie solaire",
+   "offerings": [
+    "Panneaux solaires",
+    "Batteries",
+    "Onduleurs",
+    "Installation photovoltaïque",
+    "Autonomie énergétique"
+   ],
+   "shortDesc": "Panneaux solaires monocristallins, parcs de batteries lithium et onduleurs hybrides autonomes.",
+   "fullDesc": "Dimensionnement et installation de centrales solaires résidentielles et tertiaires pour réduire jusqu'à 80% votre facture d'électricité Senelec.",
+   "iconName": "sun",
+   "coverImage": "https://images.unsplash.com/photo-1508514177221-188b1cf16e9d?auto=format&fit=crop&w=1200&q=80",
+   "realizations": [
+    {
+     "id": "sol-1",
+     "title": "Centrale photovoltaïque toiture-terrasse 15 kWc",
+     "location": "Saly Portudal, Petite Côte",
+     "phase": "Installation terminée · En service",
+     "imageUrl": "https://images.unsplash.com/photo-1545208942-e1c9c916524b?auto=format&fit=crop&w=1200&q=80",
+     "description": "36 panneaux monocristallins haute performance avec fixations inclinées en aluminium anodisé anticorrosion."
+    },
+    {
+     "id": "sol-2",
+     "title": "Rack de batteries lithium LiFePO4 20 kWh",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Raccordement baie",
+     "imageUrl": "https://images.unsplash.com/photo-1513836279014-a89f7a76ae86?auto=format&fit=crop&w=1200&q=80",
+     "description": "Batteries lithium dernière génération à 6 000 cycles garantissant une alimentation continue nuit et jour."
+    },
+    {
+     "id": "sol-3",
+     "title": "Onduleurs hybrides avec bascule automatique 0 ms",
+     "location": "Diamniadio, Dakar",
+     "phase": "Chantier en cours · Local onduleurs",
+     "imageUrl": "https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=1200&q=80",
+     "description": "Gestion intelligente du flux solaire/réseau sans microcoupure pour les appareils électroniques sensibles."
+    }
+   ]
+  },
+  {
+   "id": "climatisation",
+   "title": "Climatisation",
+   "category": "Climatisation",
+   "offerings": [
+    "Climatisation résidentielle",
+    "Commerciale",
+    "Installation",
+    "Entretien"
+   ],
+   "shortDesc": "Climatiseurs split Inverter, systèmes gainables invisibles et contrats d'entretien préventif.",
+   "fullDesc": "Solutions de confort thermique silencieuses à faible consommation énergétique, adaptées aux fortes chaleurs et au taux d'humidité de la presqu'île.",
+   "iconName": "wind",
+   "coverImage": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "clim-1",
+     "title": "Système gainable invisible avec diffuseurs d'architecte",
+     "location": "Point E, Dakar",
+     "phase": "Chantier en cours · Intégration faux-plafond",
+     "imageUrl": "https://images.unsplash.com/photo-1527030280862-64139fba04ca?auto=format&fit=crop&w=1200&q=80",
+     "description": "Diffusion d'air ultra silencieuse par fentes linéaires intégrées aux corniches pour un rendu visuel épuré."
+    },
+    {
+     "id": "clim-2",
+     "title": "Unités murales Inverter classe A+++ Daikin & Carrier",
+     "location": "Almadies, Dakar",
+     "phase": "Pose & mise en fluide frigorigène",
+     "imageUrl": "https://images.unsplash.com/photo-1621905252507-b35492cc74b4?auto=format&fit=crop&w=1200&q=80",
+     "description": "Tirage au vide, test d'étanchéité à l'azote et raccordement cuivre isolé avec condensat gravitaires sécurisés."
+    },
+    {
+     "id": "clim-3",
+     "title": "Centrale VRV / VRF pour immeuble de bureaux R+5",
+     "location": "Plateau, Dakar",
+     "phase": "Chantier en cours · Raccordement toiture",
+     "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+     "description": "Régulation indépendante de la température pièce par pièce avec récupération d'énergie haute efficacité."
+    }
+   ]
+  },
+  {
+   "id": "menuiserie-aluminium",
+   "title": "Menuiserie & aluminium",
+   "category": "Menuiserie & aluminium",
+   "offerings": [
+    "Portes",
+    "Fenêtres aluminium",
+    "Baies vitrées",
+    "Portes blindées",
+    "ALUCOBOND"
+   ],
+   "shortDesc": "Baies vitrées coulissantes, profilés aluminium thermo-laqués, portes blindées et façades ALUCOBOND.",
+   "fullDesc": "Fabrication et pose de menuiseries aluminium haut de gamme résistant à la corrosion saline, assurant isolation phonique et étanchéité cyclonique.",
+   "iconName": "door-closed",
+   "coverImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "men-1",
+     "title": "Grandes baies vitrées coulissantes 3 vantaux à galandage",
+     "location": "Ngor Virage, Dakar",
+     "phase": "Chantier en cours · Pose & réglage",
+     "imageUrl": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+     "description": "Double vitrage feuilleté acoustique 6/12/6 gaz argon avec rupture de pont thermique et joints EPDM marins."
+    },
+    {
+     "id": "men-2",
+     "title": "Façade contemporaine ventilée en panneaux ALUCOBOND",
+     "location": "Diamniadio, Dakar",
+     "phase": "Chantier en cours · Bardage façade",
+     "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+     "description": "Structure porteuse en aluminium traité anti-corrosion et plaques composites couleur champagne résistant aux UV."
+    },
+    {
+     "id": "men-3",
+     "title": "Portes blindées d'entrée pivotantes sur mesure",
+     "location": "Almadies, Dakar",
+     "phase": "Finition & réception",
+     "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+     "description": "Blindage acier électrozingué 20/10e, serrure 7 points haute sécurité A2P et habillage bois exotique traité."
+    }
+   ]
+  },
+  {
+   "id": "revetements-finitions",
+   "title": "Revêtements & finitions",
+   "category": "Revêtements & finitions",
+   "offerings": [
+    "Carrelage",
+    "Faïence",
+    "Peinture",
+    "Lambris",
+    "Faux plafonds"
+   ],
+   "shortDesc": "Grès cérame grand format 120x120, faïence murale, peintures velours et faux plafonds en staff.",
+   "fullDesc": "L'exigence du détail qui sublime l'espace : calepinage au millimètre, joints fins époxy, enduits lissés miroirs et finitions de plâtrerie exemplaires.",
+   "iconName": "paint-roller",
+   "coverImage": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "rev-1",
+     "title": "Pose de grès cérame rectifié 120x120 cm effet marbre",
+     "location": "Fann Résidence, Dakar",
+     "phase": "Chantier en cours · Pose & jointoiement",
+     "imageUrl": "https://images.unsplash.com/photo-1600566753190-17f0baa2a6c3?auto=format&fit=crop&w=1200&q=80",
+     "description": "Double encollage au mortier-colle C2S1 déformable et nivellement laser avec croisillons auto-nivelants."
+    },
+    {
+     "id": "rev-2",
+     "title": "Faux plafonds suspendus avec corniches lumineuses LED",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Staff & plâtre",
+     "imageUrl": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1200&q=80",
+     "description": "Plafonds hydrofuges dans les pièces d'eau et gorges de lumière indirecte pour une ambiance feutrée."
+    },
+    {
+     "id": "rev-3",
+     "title": "Peinture décorative soignée & enduits lissés 3 passes",
+     "location": "Mermoz, Dakar",
+     "phase": "Finitions intérieures",
+     "imageUrl": "https://images.unsplash.com/photo-1589939705384-5185137a7f0f?auto=format&fit=crop&w=1200&q=80",
+     "description": "Préparation irréprochable des subjectiles, impression fixatrice et peinture acrylique satinée dépolluante."
+    }
+   ]
+  },
+  {
+   "id": "amenagement-interieur",
+   "title": "Aménagement intérieur",
+   "category": "Aménagement intérieur",
+   "offerings": [
+    "Cuisines équipées",
+    "Dressings",
+    "Meubles sur mesure",
+    "Aménagement intérieur"
+   ],
+   "shortDesc": "Cuisines contemporaines aménagées, dressings sur mesure rétro-éclairés et design d'espace.",
+   "fullDesc": "Conception personnalisée et agencement sur mesure avec quincaillerie premium à amortisseurs Blum, plans de travail en quartz résistant et finitions soignées.",
+   "iconName": "sofa",
+   "coverImage": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "am-1",
+     "title": "Cuisine américaine ouverte avec îlot central en quartz",
+     "location": "Almadies, Dakar",
+     "phase": "Chantier en cours · Montage mobilier",
+     "imageUrl": "https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=80",
+     "description": "Façades sans poignées avec gorges biseautées, électroménager Bosch encastré et plan en quartz Calacatta."
+    },
+    {
+     "id": "am-2",
+     "title": "Dressing parental sur mesure avec vitrage fumé & LED",
+     "location": "Point E, Dakar",
+     "phase": "Ajustement & finitions",
+     "imageUrl": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1200&q=80",
+     "description": "Penderies escamotables, tiroirs à bijoux en velours et détection automatique d'ouverture des portes."
+    },
+    {
+     "id": "am-3",
+     "title": "Meuble TV suspendu & claustra en chêne massif",
+     "location": "Ngor Virage, Dakar",
+     "phase": "Installation terminée",
+     "imageUrl": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1200&q=80",
+     "description": "Séparation ajourée entre le hall et le salon offrant luminosité naturelle et cachet contemporain."
+    }
+   ]
+  },
+  {
+   "id": "promotion-immobiliere",
+   "title": "Promotion immobilière",
+   "category": "Promotion immobilière",
+   "offerings": [
+    "Vente d’appartements",
+    "Vente de résidences",
+    "Appartements meublés",
+    "Location"
+   ],
+   "shortDesc": "Commercialisation d'appartements neufs, programmes résidentiels et gestion locative de standing.",
+   "fullDesc": "Développement d'opérations immobilières emblématiques à Dakar avec sécurisation juridique des titres fonciers et rentabilité patrimoniale pérenne.",
+   "iconName": "building-2",
+   "coverImage": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "pro-1",
+     "title": "Résidence LASARRE · Appartements F3 & F4 de prestige",
+     "location": "Almadies, Dakar",
+     "phase": "Commercialisation active · VEFA",
+     "imageUrl": "https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?auto=format&fit=crop&w=1200&q=80",
+     "description": "Appartements traversants avec terrasses privatives, gardiennage 24/7 et ascenseurs privatifs."
+    },
+    {
+     "id": "pro-2",
+     "title": "Appartements meublés haut standing pour séjours d'affaires",
+     "location": "Ngor, Dakar",
+     "phase": "Disponible à la location court/moyen séjour",
+     "imageUrl": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1200&q=80",
+     "description": "Prestations hôtelières complètes, fibre optique haut débit, groupe électrogène et service conciergerie."
+    },
+    {
+     "id": "pro-3",
+     "title": "Programme de villas privatives en clos résidentiel",
+     "location": "Saly, Petite Côte",
+     "phase": "Livraison phase 1 · Vente phase 2",
+     "imageUrl": "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=1200&q=80",
+     "description": "Villas modernes avec jardin clos paysager, piscine privative et gestion de copropriété sécurisée."
+    }
+   ]
+  },
+  {
+   "id": "accompagnement",
+   "title": "Accompagnement",
+   "category": "Accompagnement",
+   "offerings": [
+    "Conseil",
+    "Devis",
+    "Étude de projet",
+    "Suivi de chantier",
+    "Coordination"
+   ],
+   "shortDesc": "Conseil personnalisé, chiffrage transparent, pilotage des corps d'état et coordination globale.",
+   "fullDesc": "Un interlocuteur unique dédié à votre projet de construction ou d'investissement, assurant la liaison entre bureaux d'études, artisans et maître d'ouvrage.",
+   "iconName": "handshake",
+   "coverImage": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1000&q=80",
+   "realizations": [
+    {
+     "id": "acc-1",
+     "title": "Réunions de coordination hebdomadaires sur chantier",
+     "location": "Tous chantiers Dakar",
+     "phase": "Coordination continue",
+     "imageUrl": "https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80",
+     "description": "Procès-verbaux détaillés, relevé des points bloquants et recalage des plannings avec l'ensemble des équipes."
+    },
+    {
+     "id": "acc-2",
+     "title": "Assistance à maîtrise d'ouvrage & conseil foncier",
+     "location": "Siège Lasarre Immo, Dakar",
+     "phase": "Audit & conseil préalable",
+     "imageUrl": "https://images.unsplash.com/photo-1581094794329-c8112a89af12?auto=format&fit=crop&w=1200&q=80",
+     "description": "Vérification de l'état de droits réels au livre foncier et optimisation financière des lots techniques."
+    },
+    {
+     "id": "acc-3",
+     "title": "Contrôle qualité & réceptions d'ouvrages minutieuses",
+     "location": "Almadies, Dakar",
+     "phase": "Opérations préalables à la réception (OPR)",
+     "imageUrl": "https://images.unsplash.com/photo-1581092162384-8987c1d64718?auto=format&fit=crop&w=1200&q=80",
+     "description": "Vérification des tolérances dimensionnelles, essais en pression et levée intégrale des réserves avant remise des clés."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "question": "Quelles sont les garanties juridiques lors d’un achat en VEFA avec Lasarre Immo ?",
+   "answer": "Toutes nos opérations de promotion sont adossées à un Titre Foncier (TF) individuel vérifié par notaire. La vente en état futur d’achèvement fait l’objet d’un contrat préliminaire de réservation (CPR) puis d’un acte authentique notarié avec échelonnement légal des paiements selon l’état d’avancement certifié des travaux."
+  },
+  {
+   "question": "Comment la diaspora sénégalaise peut-elle suivre la construction de son bien ?",
+   "answer": "Nous accompagnons la diaspora depuis la sélection du projet jusqu’à la remise des clés. Vous recevez un compte-rendu hebdomadaire intégrant photos et vidéos immersives de chantier. Les procurations notariées permettent d’acter les étapes juridiques sans nécessiter de voyage systématique à Dakar."
+  },
+  {
+   "question": "Quelles normes de construction appliquez-vous pour vos bâtiments ?",
+   "answer": "Nous dimensionnons l’ensemble de nos structures en béton armé selon les règles de calcul BAEL 91 modifiées 99 et l’Eurocode 2, avec avis systématique de bureaux de contrôle technique agréés (Veritas, Socotec ou équivalents locaux). Nos bétons sont dosés au minimum à 350 kg/m³ avec granulats et aciers haute adhérence certifiés."
+  },
+  {
+   "question": "Quel est le budget moyen pour construire une villa ou un immeuble à Dakar ?",
+   "answer": "Le coût dépend de l’architecture, de la nature du sol et des finitions souhaitées. En moyenne, comptez entre 300 000 et 550 000 FCFA par m² bâti pour une villa de standing, et un chiffrage personnalisé sur bordereau de prix unitaires pour les immeubles R+5/R+6 et centres commerciaux."
+  },
+  {
+   "question": "Quels sont les délais moyens de construction pour un projet clé en main ?",
+   "answer": "Pour une villa contemporaine individuelle, le délai moyen de livraison est de 7 à 10 mois. Pour un immeuble de moyenne hauteur (R+5 à R+7), comptez entre 16 et 22 mois à partir de l’achèvement des fondations."
+  },
+  {
+   "question": "Proposez-vous des installations d’énergie solaire et de vidéosurveillance ?",
+   "answer": "Oui, notre département BTP prend en charge les lots techniques à forte valeur ajoutée : centrales photovoltaïques hybrides avec stockage lithium pour réduire jusqu’à 70% les factures d’électricité, systèmes d’alarme anti-intrusion et vidéosurveillance IP haute définition avec consultation distante sur smartphone."
+  },
+  {
+   "question": "Comment obtenir un devis quantitatif et estimatif détaillé ?",
+   "answer": "Vous pouvez remplir notre formulaire de devis en ligne en précisant votre typologie de projet ou contacter directement nos ingénieurs par WhatsApp (+221 77 810 73 72) pour planifier une étude de faisabilité sous 48 heures."
+  }
+ ]
+}
